@@ -1,0 +1,558 @@
+{
+  "1-1": {
+    "level": "1-1",
+    "size": [
+      2048,
+      544
+    ],
+    "gravity": 1900,
+    "solids": [
+      "0,480,640x32",
+      "0,512,640x32",
+      "1408,480,640x32",
+      "1408,512,640x32",
+      "1760,416,64x32",
+      "1760,448,64x32",
+      "768,480,512x32",
+      "768,512,512x32"
+    ],
+    "oneways": [
+      "832,384,160x32"
+    ],
+    "groupKeys": [
+      "coins",
+      "enemies",
+      "hazards",
+      "npcs",
+      "platforms",
+      "springs"
+    ],
+    "coins": [
+      "coin|1296,14|18x18||",
+      "coin|1328,14|18x18||",
+      "coin|1360,14|18x18||",
+      "coin|1392,14|18x18||",
+      "coin|144,14|18x18||",
+      "coin|1584,11|18x18||",
+      "coin|1616,11|18x18||",
+      "coin|1648,11|18x18||",
+      "coin|1680,11|18x18||",
+      "coin|208,14|18x18||",
+      "coin|272,14|18x18||",
+      "coin|656,14|18x18||",
+      "coin|688,14|18x18||",
+      "coin|720,14|18x18||",
+      "coin|752,14|18x18||",
+      "coin|848,11|18x18||",
+      "coin|880,11|18x18||",
+      "coin|912,11|18x18||",
+      "coin|944,11|18x18||",
+      "coin|976,11|18x18||"
+    ],
+    "enemies": [
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62"
+    ],
+    "enemyCount": 3,
+    "npcs": [],
+    "springs": [
+      "spring|1616,14|28x20||"
+    ],
+    "hazards": [
+      "spike|1008,14|28x15||",
+      "spike|1040,14|28x15||"
+    ],
+    "platforms": 0,
+    "goal": [
+      1968,
+      480
+    ],
+    "colliders": "collide,collide,collide,collide,collide,collide,collide,overlap,overlap,overlap,overlap,overlap,overlap",
+    "player": {
+      "methods": "bounce,constructor,direction,hurt,isInvulnerable,kill,springBounce,tryAirJump,update",
+      "texture": "hero",
+      "body": [
+        16,
+        24
+      ],
+      "tileX": 2
+    },
+    "camera": {
+      "bounds": [
+        2048,
+        544
+      ],
+      "deadzone": [
+        150,
+        90
+      ],
+      "lerp": [
+        0.14,
+        0.14
+      ]
+    },
+    "background": [
+      "Graphics@-51/0",
+      "Graphics@-50/0.25",
+      "Graphics@-49/0.45",
+      "Graphics@-40/0.1"
+    ],
+    "hudText": [
+      "0",
+      "SCORE 0",
+      "First Steps",
+      "♥♥♥",
+      "❚❚"
+    ],
+    "hudObjects": 8
+  },
+  "1-2": {
+    "level": "1-2",
+    "size": [
+      2304,
+      544
+    ],
+    "gravity": 1900,
+    "solids": [
+      "0,480,704x32",
+      "0,512,704x32",
+      "1696,480,608x32",
+      "1696,512,608x32",
+      "896,480,704x32",
+      "896,512,704x32"
+    ],
+    "oneways": [
+      "1792,384,128x32",
+      "320,384,128x32",
+      "480,320,128x32"
+    ],
+    "groupKeys": [
+      "coins",
+      "enemies",
+      "hazards",
+      "npcs",
+      "platforms",
+      "springs"
+    ],
+    "coins": [
+      "coin|1104,10|18x18||",
+      "coin|1136,10|18x18||",
+      "coin|1168,10|18x18||",
+      "coin|1200,10|18x18||",
+      "coin|1488,14|18x18||",
+      "coin|1520,14|18x18||",
+      "coin|1552,14|18x18||",
+      "coin|1808,11|18x18||",
+      "coin|1840,11|18x18||",
+      "coin|1872,11|18x18||",
+      "coin|1904,11|18x18||",
+      "coin|2096,14|18x18||",
+      "coin|2128,14|18x18||",
+      "coin|272,14|18x18||",
+      "coin|304,14|18x18||",
+      "coin|336,11|18x18||",
+      "coin|368,11|18x18||",
+      "coin|400,11|18x18||",
+      "coin|432,11|18x18||",
+      "coin|496,9|18x18||",
+      "coin|528,9|18x18||",
+      "coin|560,9|18x18||",
+      "coin|592,9|18x18||",
+      "coin|720,12|18x18||",
+      "coin|752,12|18x18||",
+      "coin|784,12|18x18||",
+      "coin|816,12|18x18||",
+      "coin|848,12|18x18||"
+    ],
+    "enemies": [
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62"
+    ],
+    "enemyCount": 4,
+    "npcs": [
+      "npc|176,14|26x28||"
+    ],
+    "springs": [
+      "spring|1136,14|28x20||"
+    ],
+    "hazards": [
+      "spike|1424,14|28x15||",
+      "spike|1456,14|28x15||"
+    ],
+    "platforms": 1,
+    "goal": [
+      2224,
+      480
+    ],
+    "colliders": "collide,collide,collide,collide,collide,collide,collide,overlap,overlap,overlap,overlap,overlap,overlap",
+    "player": {
+      "methods": "bounce,constructor,direction,hurt,isInvulnerable,kill,springBounce,tryAirJump,update",
+      "texture": "hero",
+      "body": [
+        16,
+        24
+      ],
+      "tileX": 2
+    },
+    "camera": {
+      "bounds": [
+        2304,
+        544
+      ],
+      "deadzone": [
+        150,
+        90
+      ],
+      "lerp": [
+        0.14,
+        0.14
+      ]
+    },
+    "background": [
+      "Graphics@-51/0",
+      "Graphics@-50/0.25",
+      "Graphics@-49/0.45",
+      "Graphics@-40/0.1"
+    ],
+    "hudText": [
+      "0",
+      "SCORE 0",
+      "The Toolkit",
+      "♥♥♥",
+      "❚❚"
+    ],
+    "hudObjects": 8
+  },
+  "1-3": {
+    "level": "1-3",
+    "size": [
+      5120,
+      544
+    ],
+    "gravity": 1900,
+    "solids": [
+      "0,128,32x32",
+      "0,160,32x32",
+      "0,192,32x32",
+      "0,224,32x32",
+      "0,256,32x32",
+      "0,288,32x32",
+      "0,320,32x32",
+      "0,352,32x32",
+      "0,384,32x32",
+      "0,416,32x32",
+      "0,448,32x32",
+      "0,480,1120x32",
+      "0,512,1120x32",
+      "0,96,32x32",
+      "1248,480,1376x32",
+      "1248,512,1376x32",
+      "1792,416,384x32",
+      "1792,448,416x32",
+      "1856,352,256x32",
+      "1856,384,288x32",
+      "1920,288,128x32",
+      "1920,320,160x32",
+      "2560,448,64x32",
+      "2592,416,32x32",
+      "2752,416,160x32",
+      "2752,448,192x32",
+      "2752,480,480x32",
+      "2752,512,480x32",
+      "3552,480,1568x32",
+      "3552,512,1568x32",
+      "4160,416,192x32",
+      "4160,448,224x32",
+      "4192,384,128x32",
+      "4736,448,384x32",
+      "4768,416,352x32",
+      "5056,128,64x32",
+      "5056,160,64x32",
+      "5056,192,64x32",
+      "5056,224,64x32",
+      "5056,256,64x32",
+      "5056,288,64x32",
+      "5056,320,64x32",
+      "5056,352,64x32",
+      "5056,384,64x32",
+      "5056,96,64x32",
+      "512,448,288x32",
+      "544,416,224x32",
+      "576,384,160x32"
+    ],
+    "oneways": [
+      "1344,352,128x32",
+      "3616,256,128x32"
+    ],
+    "groupKeys": [
+      "coins",
+      "enemies",
+      "hazards",
+      "npcs",
+      "platforms",
+      "springs"
+    ],
+    "coins": [
+      "coin|1136,11|18x18||",
+      "coin|1168,11|18x18||",
+      "coin|1200,11|18x18||",
+      "coin|1232,11|18x18||",
+      "coin|1360,9|18x18||",
+      "coin|1392,9|18x18||",
+      "coin|1424,9|18x18||",
+      "coin|1456,9|18x18||",
+      "coin|1872,9|18x18||",
+      "coin|1904,9|18x18||",
+      "coin|1936,7|18x18||",
+      "coin|1968,7|18x18||",
+      "coin|2064,8|18x18||",
+      "coin|2096,9|18x18||",
+      "coin|2128,10|18x18||",
+      "coin|2160,11|18x18||",
+      "coin|2192,12|18x18||",
+      "coin|2224,13|18x18||",
+      "coin|2384,11|18x18||",
+      "coin|2416,11|18x18||",
+      "coin|2448,11|18x18||",
+      "coin|2640,10|18x18||",
+      "coin|2672,10|18x18||",
+      "coin|2704,10|18x18||",
+      "coin|272,14|18x18||",
+      "coin|2736,10|18x18||",
+      "coin|304,14|18x18||",
+      "coin|3312,10|18x18||",
+      "coin|3344,10|18x18||",
+      "coin|336,14|18x18||",
+      "coin|3376,10|18x18||",
+      "coin|3408,10|18x18||",
+      "coin|3440,10|18x18||",
+      "coin|3472,10|18x18||",
+      "coin|3632,6|18x18||",
+      "coin|3664,6|18x18||",
+      "coin|368,14|18x18||",
+      "coin|3696,6|18x18||",
+      "coin|3728,6|18x18||",
+      "coin|4336,11|18x18||",
+      "coin|4368,11|18x18||",
+      "coin|4400,11|18x18||",
+      "coin|4528,11|18x18||",
+      "coin|4560,11|18x18||",
+      "coin|4816,12|18x18||",
+      "coin|4848,12|18x18||",
+      "coin|4880,12|18x18||",
+      "coin|624,11|18x18||",
+      "coin|656,11|18x18||",
+      "coin|688,11|18x18||",
+      "coin|752,11|18x18||",
+      "coin|784,12|18x18||",
+      "coin|816,13|18x18||",
+      "coin|944,12|18x18||",
+      "coin|976,12|18x18||"
+    ],
+    "enemies": [
+      "frost-bird|moving|22x14|150|85",
+      "frost-bird|moving|22x14|150|85",
+      "frost-bird|moving|22x14|150|85",
+      "frost-bird|moving|22x14|150|85",
+      "frost-bird|moving|22x14|150|85",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62",
+      "walker|moving|24x26|100|62"
+    ],
+    "enemyCount": 10,
+    "npcs": [
+      "npc|176,14|26x28||"
+    ],
+    "springs": [
+      "spring|3600,14|28x20||"
+    ],
+    "hazards": [
+      "frost-cactus-1|1008,15|18x24||",
+      "frost-cactus-1|2000,9|18x24||",
+      "frost-cactus-1|4688,15|18x24||",
+      "frost-cactus-2|3984,15|18x56||",
+      "frost-ice-spike|2384,14|28x15||",
+      "frost-ice-spike|2416,14|28x15||",
+      "frost-ice-spike|2448,14|28x15||",
+      "frost-ice-spike|4528,14|28x15||",
+      "frost-ice-spike|4560,14|28x15||"
+    ],
+    "platforms": 1,
+    "goal": [
+      4976,
+      416
+    ],
+    "colliders": "collide,collide,collide,collide,collide,collide,collide,overlap,overlap,overlap,overlap,overlap,overlap,collide,collide,collide,overlap,overlap",
+    "player": {
+      "methods": "constructor,update",
+      "texture": "hero",
+      "body": [
+        16,
+        24
+      ],
+      "tileX": 2
+    },
+    "camera": {
+      "bounds": [
+        5120,
+        544
+      ],
+      "deadzone": [
+        150,
+        90
+      ],
+      "lerp": [
+        0.14,
+        0.14
+      ]
+    },
+    "background": [
+      "Image@-100/0",
+      "Graphics@-99/0",
+      "TileSprite@-98/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "Image@-52/0",
+      "TileSprite@-51/0",
+      "TileSprite@-50/0",
+      "TileSprite@-49/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0",
+      "Image@-40/0"
+    ],
+    "hudText": [
+      "0",
+      "SCORE 0",
+      "Frostfall Pass",
+      "♥♥♥",
+      "❚❚",
+      "♥",
+      "100%"
+    ],
+    "hudObjects": 17
+  }
+}
